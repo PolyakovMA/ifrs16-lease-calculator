@@ -144,7 +144,3 @@ def calculate_ifrs16(input_file, output, start_date, adj_date):
           f"Valid: {valid_contracts+1} contracts\n",
           f"Invalid: {len(invalid_contracts)} contracts"
           )
-
-input_file1 = "C:\\Users\\marin\\OneDrive\\Рабочий стол\\Projects\\IFRS 16\\data\\IFRS_16.xlsx"
-output_file2 = "C:\\Users\\marin\\OneDrive\\Рабочий стол\\Projects\\IFRS 16\\data\\Output_example.xlsx"
-calculate_ifrs16(input_file1, output_file2, '31.12.2022', '31.12.2023')
